@@ -1,0 +1,79 @@
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">MyNotes</string>
+
+    <!-- Écran Liste des Notes -->
+    <string name="note_list_title">Mes Notes</string>
+    <string name="empty_list">Aucune note.\nAppuyez sur + pour ajouter.</string>
+    <string name="add_note">Ajouter une note</string>
+
+    <!-- Écran Ajouter une Note -->
+    <string name="new_note_title">Nouvelle Note</string>
+    <string name="edit_note_title">Modifier la Note</string>
+    <string name="hint_note_name">Titre de la note</string>
+    <string name="hint_note_description">Description</string>
+    <string name="hint_note_date">Date (JJ/MM/AAAA)</string>
+    <string name="label_priority">Priorité</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_add_photo">📷 Ajouter une photo</string>
+
+    <!-- Priorités -->
+    <string name="priority_high">Haute</string>
+    <string name="priority_medium">Moyenne</string>
+    <string name="priority_low">Basse</string>
+
+    <!-- Écran Détails -->
+    <string name="detail_title">Détails de la Note</string>
+    <string name="label_title">Titre</string>
+    <string name="label_date">Date</string>
+    <string name="label_priority_detail">Priorité</string>
+    <string name="label_description">Description</string>
+    <string name="btn_back">← Retour</string>
+    <string name="btn_edit">Modifier</string>
+    <string name="btn_delete">Supprimer</string>
+
+    <!-- Écran Caméra -->
+    <string name="camera_title">Capturer Photo</string>
+    <string name="btn_capture">📷 Capturer</string>
+    <string name="btn_gallery">🖼️ Galerie</string>
+    <string name="image_captured">Image capturée</string>
+    <string name="capture_instruction">Appuyez sur Capturer pour prendre une photo\nou Galerie pour en sélectionner une</string>
+
+    <!-- Messages de validation -->
+    <string name="error_empty_title">Veuillez entrer un titre</string>
+    <string name="error_empty_description">Veuillez entrer une description</string>
+    <string name="error_empty_date">Veuillez entrer une date</string>
+    <string name="error_invalid_date">Format de date invalide</string>
+    <string name="success_note_saved">Note sauvegardée avec succès</string>
+    <string name="success_note_deleted">Note supprimée</string>
+
+    <!-- Messages caméra -->
+    <string name="photo_saved">Photo sauvegardée</string>
+    <string name="error_camera_unavailable">Caméra non disponible</string>
+    <string name="error_gallery_unavailable">Galerie non disponible</string>
+    <string name="error_loading_image">Erreur lors du chargement de l\'image</string>
+    <string name="error_saving_image">Erreur lors de la sauvegarde</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_title">Permission Caméra</string>
+    <string name="permission_camera_message">Cette application a besoin d\'accéder à la caméra pour capturer des photos.</string>
+    <string name="permission_storage_title">Permission Stockage</string>
+    <string name="permission_storage_message">Cette application a besoin d\'accéder au stockage pour sauvegarder les photos.</string>
+    <string name="permission_denied">Permission refusée</string>
+    <string name="permission_granted">Permission accordée</string>
+
+    <!-- Dialogues -->
+    <string name="dialog_delete_title">Supprimer la note</string>
+    <string name="dialog_delete_message">Êtes-vous sûr de vouloir supprimer cette note ?</string>
+    <string name="dialog_exit_title">Quitter</string>
+    <string name="dialog_exit_message">Voulez-vous quitter sans sauvegarder ?</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Descriptions de contenu -->
+    <string name="cd_priority_indicator">Indicateur de priorité</string>
+    <string name="cd_note_image">Image de la note</string>
+    <string name="cd_fab_add">Bouton ajouter</string>
+</resources>
